@@ -48,6 +48,35 @@ Default credentials:
 - Username: `user` | Password: `user123` (User)
 
 ### 5. Run Application
+
+## 🚀 Deployment ke Railway
+
+### Persiapan
+1. **Buat Repository GitHub**
+   - Buat repository baru di GitHub
+   - Push kode ini ke repository tersebut
+
+### Deploy ke Railway
+1. **Daftar Railway**: Kunjungi [railway.app](https://railway.app) dan buat akun
+2. **Connect GitHub**: 
+   - Klik "New Project" → "Deploy from GitHub repo"
+   - Connect GitHub account Anda
+   - Pilih repository inventory-management-system
+3. **Auto Deploy**: Railway akan otomatis detect Python app dan deploy
+4. **Database Setup**: 
+   - Railway akan provide PostgreSQL database otomatis
+   - DATABASE_URL akan di-set otomatis
+5. **Environment Variables** (Opsional):
+   - `SECRET_KEY`: Random string untuk security (Railway generate otomatis)
+   - `FLASK_ENV`: Set ke `production`
+
+### Default Credentials
+Setelah deploy, aplikasi akan accessible dengan credentials:
+- **Admin**: username `admin`, password `admin123`
+- **User**: username `user`, password `user123`
+
+### URL Aplikasi
+Railway akan provide URL seperti: `https://inventory-management.up.railway.app`
 ```bash
 python test.py
 ```
